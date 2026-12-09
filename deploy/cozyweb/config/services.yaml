@@ -1,0 +1,57 @@
+- 个人网站:
+  - CozyWeb 博客:
+      href: https://cozyweb.cloud
+      description: cozy 的个人博客与服务器建设日记
+      icon: https://cozyweb.cloud/favicon.ico
+      target: _blank
+- 公共工具:
+  - Omni Tools:
+      href: https://tools.cozyweb.cloud/
+      description: 图片裁剪、格式转换及其他浏览器工具
+      icon: mdi-tools
+      target: _blank
+  - CozyWeb 游戏厅:
+      href: https://games.cozyweb.cloud/
+      description: 中文网页游戏与账号云存档
+      icon: mdi-gamepad-variant-outline
+      target: _blank
+- 私人服务:
+  - FileBrowser Quantum:
+      href: https://files.cozyweb.cloud
+      description: 私人文件管理与上传下载
+      icon: filebrowser.png
+      target: _blank
+  - Gitea:
+      href: https://git.cozyweb.cloud
+      description: 私人 Git 仓库与代码管理
+      icon: gitea.png
+      target: _blank
+  - Homepage:
+      href: https://home.cozyweb.cloud
+      description: CozyWeb 统一导航入口
+      icon: homepage.png
+  - Miniflux:
+      href: https://rss.cozyweb.cloud
+      description: 私人 RSS 订阅与阅读中心
+      icon: miniflux.png
+      target: _blank
+  - 提示词库:
+      href: https://prompts.cozyweb.cloud/
+      icon: https://prompts.cozyweb.cloud/assets/library-icon-192.png
+      description: 管理 Prompt、Skill、MCP 和示例图
+- 运维监控:
+  - Uptime Kuma:
+      href: https://status.cozyweb.cloud
+      description: 服务在线状态与可用性监控
+      icon: uptime-kuma.png
+      target: _blank
+  - Dozzle:
+      href: https://logs.cozyweb.cloud
+      description: Docker 容器实时日志
+      icon: dozzle.png
+      target: _blank
+  - Glances:
+      href: https://home.cozyweb.cloud/glances/
+      description: 宿主机 CPU、内存、Swap、磁盘、网络与进程
+      icon: glances.png
+      target: _blank

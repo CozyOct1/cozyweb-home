@@ -1,0 +1,19 @@
+name: homepage
+services:
+  homepage:
+    image: ghcr.io/gethomepage/homepage:v2.7.0
+    container_name: homepage
+    restart: unless-stopped
+    ports:
+    - 127.0.0.1:3000:3000
+    volumes:
+    - ${COZYWEB_STATE_DIR:-./state}/config:/app/config
+    environment:
+      HOMEPAGE_ALLOWED_HOSTS: 127.0.0.1:3000,localhost:3000,home.cozyweb.cloud
+    mem_limit: 256m
+    mem_reservation: 128m
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: '3'

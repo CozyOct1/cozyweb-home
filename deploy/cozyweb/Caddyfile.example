@@ -1,0 +1,13 @@
+# Integrate this site block in the shared Caddy configuration.
+home.cozyweb.cloud {
+    encode gzip
+    basic_auth argon2id {
+        {$COZYWEB_HOME_AUTH_USER} {$COZYWEB_HOME_AUTH_HASH}
+    }
+    handle /glances* {
+        reverse_proxy {$COZYWEB_GLANCES_UPSTREAM}
+    }
+    handle {
+        reverse_proxy homepage:3000
+    }
+}
