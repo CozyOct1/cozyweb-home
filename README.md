@@ -1,15 +1,12 @@
 # CozyWeb 服务导航
 
-`home.cozyweb.cloud` 使用 Homepage 汇总 CozyWeb 站点、私人服务和运维入口。仓库包含 Homepage 上游源码，以及 CozyWeb 的服务分组、导航样式配置和 Caddy 接入样例。
+基于 Homepage 的导航面板，将 CozyWeb 站点、私人服务和运维入口集中在一个页面。
 
-[![部署镜像 Homepage 2.7.0](https://img.shields.io/badge/Homepage-2.7.0-4353ff)](deploy/cozyweb/compose.yaml)
-[![上游许可证 GPLv3](https://img.shields.io/badge/License-GPLv3-blue)](LICENSE)
+[访问站点](https://home.cozyweb.cloud/) · [配置样例](deploy/cozyweb/config/) · [部署说明](deploy/cozyweb/README.md)
 
-[上游 README](README.upstream.md) · [部署说明](deploy/cozyweb/README.md)
+## 快速开始
 
-## 启动导航面板
-
-需要 Docker 和 Docker Compose。把样例配置复制到独立的应用数据目录，再启动 Homepage。
+需要 Docker 和 Docker Compose。以下步骤把样例复制到新实例的配置目录。
 
 ```sh
 cd deploy/cozyweb
@@ -19,12 +16,12 @@ docker compose config --quiet
 docker compose up -d
 ```
 
-打开 `http://127.0.0.1:3000` 检查导航。服务分组和主题可在 [配置样例](deploy/cozyweb/config/)中查看。
+打开 `http://127.0.0.1:3000` 检查导航。站点分组、主题与资源组件通过 YAML 配置维护。[配置样例](deploy/cozyweb/config/)
 
-## 线上接入
+## 部署与维护
 
-域名访问通过 Caddy 的身份验证。`/glances/` 由 Caddy 转发给 Glances，后端地址和身份验证参数由部署环境提供。[Caddy 样例](deploy/cozyweb/Caddyfile.example) · [部署说明](deploy/cozyweb/README.md)
+通过 Caddy 接入域名时，将 Caddy 加入 `homepage_default` 网络。Caddy 示例配置了访问身份验证，并将 `/glances/` 转发给 Glances。认证参数和 Glances 后端地址由部署环境提供。[Docker Compose](deploy/cozyweb/compose.yaml) · [Caddy 示例](deploy/cozyweb/Caddyfile.example) · [部署说明](deploy/cozyweb/README.md)
 
 ## 上游与许可
 
-Homepage 的安装、开发和应用集成文档由上游发布。仓库附带上游 GPLv3 许可证。[Homepage 上游](https://github.com/gethomepage/homepage) · [许可证](LICENSE)
+部署模板使用 Homepage **2.7.0** 镜像。仓库保留该版本上游源码及 GPLv3 许可证，CozyWeb 部分提供导航配置和部署模板。[Homepage 上游](https://github.com/gethomepage/homepage) · [上游 README](README.upstream.md) · [许可证](LICENSE)
